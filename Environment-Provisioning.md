@@ -171,10 +171,10 @@
 
 ### NestedESXi Set-up and Configuration
 * Use this [template](https://www.virtuallyghetto.com/nested-virtualization/nested-esxi-virtual-appliance) to deploy 3 instances of the Nested ESXI 6.7U3 using the OVA file
-* Inial root password set up is in Additional Options portion of VM Creation
+* Default Root Password: `VMware1!`
 
 ***
 
 ### Milestone Completion
-[Milestone Demonstration]()    
+[Milestone Demonstration](https://drive.google.com/file/d/1NNrcOIfVu24A_ru_wXlJ7skB5QO2ClXQ/view?usp=sharing)    
 [Reflection](https://github.com/absentee-neptune/SYS-350/wiki/Week-1-&-2)
