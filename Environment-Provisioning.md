@@ -177,4 +177,4 @@
 
 ### Milestone Completion
 [Milestone Demonstration]()    
-[Reflection]()
+[Reflection](https://github.com/absentee-neptune/SYS-350/wiki/Week-1-&-2)
