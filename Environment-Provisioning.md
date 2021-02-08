@@ -34,11 +34,12 @@
     * Change the hostname to `super5`, then press `Enter`
 * Press `Esc` to exit the _Configure Management Network_ menu and press `Y` to apply the changes and restart the network
 
+***
+
 **Logging in and Setting up VMware ESXi**
 * On a new tab in the browser navigate to `https://super5.cyber.local`
   * Proceed even though the connection is not private
   * Input ESXi root credentials and login
-<img width="1156" alt="Screen Shot 2020-09-13 at 8 53 14 PM" src="https://user-images.githubusercontent.com/56193455/93033214-47504880-f603-11ea-8a25-29d71718ce65.png">
 
 * Select the Storage tab on the side
   * Rename `datastore1` to `datastore1-super5`
@@ -47,9 +48,6 @@
     * Name the new datastore `datastore2-super5`, then press Next
     * Leave the default selection then press Next
     * Review the configurations then press Finish
-<img width="801" alt="Screen Shot 2020-09-13 at 8 56 26 PM" src="https://user-images.githubusercontent.com/56193455/93033848-fe4dc380-f605-11ea-9724-0fb12ea7df80.png">
-
-***
 
 **Setting up `datastore2-super5`**
 * Open `datastore2-super5` and select _Datastore Browser_
@@ -64,14 +62,12 @@
 * Select _Add standard virtual switch_
   * Name it `Nested-LAN`
   * Delete the Uplink, then press Add
-<img width="889" alt="Screen Shot 2020-09-13 at 9 00 52 PM" src="https://user-images.githubusercontent.com/56193455/93033445-4a980400-f604-11ea-971b-0957c68c9d0c.png">
 
 **Creating Port Groups**
 * Switch to the _Port groups_ tab
 * Select _Add port group_
   * Name it `Nested-LAN`
   * Tie it to the `Nested-LAN` vSwitch, then press Add
-<img width="790" alt="Screen Shot 2020-09-13 at 8 57 45 PM" src="https://user-images.githubusercontent.com/56193455/93033403-22100a00-f604-11ea-82fd-4a62c59d1ed8.png">
 
 **Creating a Virtual Machine**
 * Select the _Virtual Machine_ tab on the side
@@ -89,11 +85,10 @@
     > Make sure to change the Disk Provisioning for the Hard Disk to Thin Provisioning   
     and Select vyOS for the Datastore ISO file
   * Review the configurations then press Finish
-<img width="1000" alt="Screen Shot 2020-09-13 at 9 25 42 PM" src="https://user-images.githubusercontent.com/56193455/93034346-c2b3f900-f607-11ea-9240-62a0a24b1a2b.png">
 
 ***
 
-**Initial vyOS Configuration**
+### Initial vyOS Configuration
 * Power on the VM and open it
   * Pick the first option when the main screen pops up to install vyOS
 * After it is completed the login option should appear
@@ -103,7 +98,6 @@
   * Pick the defaults throughout
   * Choose a strong password
   * After the installation is completed type: `reboot` to restart the machine   
-<img width="1017" alt="Screen Shot 2020-09-15 at 2 25 06 PM" src="https://user-images.githubusercontent.com/56193455/93260317-36bce100-f76f-11ea-9a74-b976384e13e3.png">
 
 **Configure vyOS Network**
 * Set eth0 to a Static IP Address, use the following commands:
@@ -138,3 +132,14 @@
   * `commit`
   * `save`
 * Restart the VM
+
+***
+
+### MGMT01 Set-up and Configuration
+* While installing use the default settings
+* Log in when the installation has finally completed and the VM has restarted
+
+* Change the network adapter setting from VM Network to 480-WAN
+* Power on and log in
+* Change the network settings to the following, then save:    
+<img width="801" alt="Screen Shot 2020-09-15 at 8 44 07 PM" src="https://user-images.githubusercontent.com/56193455/93279139-7ba73e80-f794-11ea-996c-3a1390e0946c.png">
