@@ -139,7 +139,7 @@
 * While installing use the default settings
 * Log in when the installation has finally completed and the VM has restarted
   * Change the network adapter setting from VM Network to Nested-LAN
-  * Change the network settings to the appropriate information
+  * Change the network settings to the appropriate network assignment
   * Restart the network
 
 ***
@@ -164,6 +164,16 @@
 * Before starting the machine, change the network adapter to Nested-LAN
 * When powered on and gone through the initial user set-up, go to server manager and do the following:
   * Change the hostname to `ad`
-  * Change the network settings to the following:    
-    <img width="294" alt="Screen Shot 2020-09-24 at 10 32 52 AM" src="https://user-images.githubusercontent.com/56193455/94159386-7bbcd380-fe51-11ea-8dd0-7dc681697df8.png">
+  * Change the network settings to the appropriate network assignment
 * Then reboot the system
+
+***
+
+### NestedESXi Set-up and Configuration
+
+
+***
+
+### Milestone Deliverables
+[Milestone Completion]()
+[Reflection]()
