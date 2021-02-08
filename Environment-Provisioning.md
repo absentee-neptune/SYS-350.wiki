@@ -174,6 +174,6 @@
 
 ***
 
-### Milestone Deliverables
-[Milestone Completion]()
+### Milestone Completion
+[Milestone Demonstration]()
 [Reflection]()
