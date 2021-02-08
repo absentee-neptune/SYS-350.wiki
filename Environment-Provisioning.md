@@ -138,6 +138,32 @@
 ### MGMT01 Set-up and Configuration
 * While installing use the default settings
 * Log in when the installation has finally completed and the VM has restarted
-  * Change the network adapter setting from VM Network to 480-WAN
-  * Change the network settings to the following, then save:    
-<img width="801" alt="Screen Shot 2020-09-15 at 8 44 07 PM" src="https://user-images.githubusercontent.com/56193455/93279139-7ba73e80-f794-11ea-996c-3a1390e0946c.png">
+  * Change the network adapter setting from VM Network to Nested-LAN
+  * Change the network settings to the appropriate information
+  * Restart the network
+
+***
+
+### AD Set-up and Configuration
+**Creating the VM**
+* Select the _Virtual Machine_ tab on the side
+* Select _Create/Register VM_
+  * Leave the default selection then press Next
+  * Select a name and guest OS
+    * Name the new VM `AD`
+    * Switch the Compatability to ESXi 6.5
+    * Select Windows for the Guest OS family
+    * Select Windows Server 2016 or later (64-bit) for the Guest OS version
+    * Press Next
+  * Select `datastore2-super5` as the Storage, then press Next
+  * Customize the Settings to match this:    
+    <img width="794" alt="Screen Shot 2020-09-24 at 7 32 50 AM" src="https://user-images.githubusercontent.com/56193455/94139971-8e76de80-fe38-11ea-9a33-86716b63c075.png">
+    > Make sure to change the Disk Provisioning for the Hard Disks to Thin Provisioning   
+    and Select Windows Server for the Datastore ISO file
+  * Review the configurations then press Finish
+* Before starting the machine, change the network adapter to Nested-LAN
+* When powered on and gone through the initial user set-up, go to server manager and do the following:
+  * Change the hostname to `ad`
+  * Change the network settings to the following:    
+    <img width="294" alt="Screen Shot 2020-09-24 at 10 32 52 AM" src="https://user-images.githubusercontent.com/56193455/94159386-7bbcd380-fe51-11ea-8dd0-7dc681697df8.png">
+* Then reboot the system
