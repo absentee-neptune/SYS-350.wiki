@@ -138,8 +138,6 @@
 ### MGMT01 Set-up and Configuration
 * While installing use the default settings
 * Log in when the installation has finally completed and the VM has restarted
-
-* Change the network adapter setting from VM Network to 480-WAN
-* Power on and log in
-* Change the network settings to the following, then save:    
+  * Change the network adapter setting from VM Network to 480-WAN
+  * Change the network settings to the following, then save:    
 <img width="801" alt="Screen Shot 2020-09-15 at 8 44 07 PM" src="https://user-images.githubusercontent.com/56193455/93279139-7ba73e80-f794-11ea-996c-3a1390e0946c.png">
