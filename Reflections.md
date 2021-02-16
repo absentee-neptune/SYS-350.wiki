@@ -1,2 +1,2 @@
-* [[Week 1 + 2]]
+* [Week 1 & 2](https://github.com/absentee-neptune/SYS-350/wiki/Week-1-&-2)
 * [[Week 3]]
