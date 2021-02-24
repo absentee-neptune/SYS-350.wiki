@@ -21,7 +21,7 @@ I deployed a host profile that added a new admin user (`brianna`), set the root 
 ### Milestone Completion
 [Milestone Demontration](https://drive.google.com/file/d/1RKLsIatQ8QmbvlMInt3vgNxI7uNpnnUF/view)
 
-[Reflection]()
+[Reflection](https://github.com/absentee-neptune/SYS-350/wiki/Week-4)
 
 ***
 
