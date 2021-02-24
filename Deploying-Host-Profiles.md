@@ -12,7 +12,7 @@ When I ran the command, a bunch of data popped up which looked liked it would be
 
 **Deploying a Host Profile to the Cluster**
 
-I deployed a host profile that added a new admin user (`brianna`), set the root password for the hosts, added a new Host portgroup (`Nested-LAN HP`), added a new vSwitch (`CYBER`), and added a new role (`Test`). I attached and checked the compliance of the Host Profile against the three nested ESXi hosts and it is all good. Seeing the applied changes will be shown in the demo.
+I deployed a host profile that added a new admin user (`brianna`), set the root password for the hosts, added a new VM portgroup (`Nested-LAN HP`), added a new vSwitch (`CYBER`), and added a new role (`Test`). I attached and checked the compliance of the Host Profile against the three nested ESXi hosts and it is all good. Seeing the applied changes will be shown in the demo.
 
 <img width="825" alt="Screen Shot 2021-02-24 at 12 44 08 AM" src="https://user-images.githubusercontent.com/56193455/108953607-7e5a6980-7639-11eb-8b5d-bd7bf764c756.png">
 
