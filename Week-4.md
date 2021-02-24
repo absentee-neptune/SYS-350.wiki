@@ -1,0 +1,3 @@
+**Issues**
+
+I had MANY issues while doing this lab, whether from not understanding the concepts or regular technical issues with the nested-ESXi hosts since I had to completely redo one. I definitely learned to read over how-to's a bit more carefully to understand the concepts a bit better, and when using a host profile make sure to remediate the cluster for the host profile after every change. That was the only way (it seemed for me) that the changes would be pushed through to the hosts. Thank you so much for the help Harris, I appreciate it.
