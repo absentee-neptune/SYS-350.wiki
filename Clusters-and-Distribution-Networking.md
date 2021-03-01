@@ -16,7 +16,7 @@ The Distributed Switch of vCenter provides a centralized interface for configura
 ### Milestone Completion
 [Milestone Completion]()
 
-[Reflection]()
+[Reflection](https://github.com/absentee-neptune/SYS-350/wiki/Week-5)
 
 ***
 
