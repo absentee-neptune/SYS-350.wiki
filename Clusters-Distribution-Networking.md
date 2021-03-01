@@ -11,7 +11,7 @@ The Distributed Switch of vCenter provides a centralized interface for configura
 
 ***
 
-### Milsestone Completion
+### Milestone Completion
 [Milestone Completion]()
 
 [Reflection]()
