@@ -11,9 +11,14 @@ The Distributed Switch of vCenter provides a centralized interface for configura
 
 ***
 
-### **Milsestone Completion**
+### Milsestone Completion
+[Milestone Completion]()
 
-### **Resources**
+[Reflection]()
+
+***
+
+### Resources 
 * https://kb.vmware.com/s/article/1022312
 * http://www.vmskills.com/2010/10/static-dynamic-and-ephemeral-binding-in.html#!
 * https://www.vmware.com/in/products/vsphere/distributed-switch.html
