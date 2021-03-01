@@ -9,7 +9,11 @@ You can assign a virtual machine to a distributed port group with ephemeral port
 
 The Distributed Switch of vCenter provides a centralized interface for configuration, monitoring, and administration of VM access switching for the data center. It offers simplified VM network configuration to streamline provisioning, administration, and the monitoring of the specific virtual network across multiple VMs. This simplification offers enhanced network monitoring and troubleshooting capabilities and support for advanced VMware networking features. This can greatly benefit enterprises that rely solely on the VMware infrastructure.
 
-**Resources**
+***
+
+### **Milsestone Completion**
+
+### **Resources**
 * https://kb.vmware.com/s/article/1022312
 * http://www.vmskills.com/2010/10/static-dynamic-and-ephemeral-binding-in.html#!
 * https://www.vmware.com/in/products/vsphere/distributed-switch.html
