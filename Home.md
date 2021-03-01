@@ -2,6 +2,6 @@
 * [[Environment Provisioning]]
 * [[vCenter]]
 * [[Deploying Host Profiles]]
-* [[Clusters/Distribution Networking]]
+* [[Clusters and Distribution Networking]]
 
 ### [[Reflections]]
