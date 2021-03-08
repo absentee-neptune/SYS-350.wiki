@@ -3,5 +3,6 @@
 * [[vCenter]]
 * [[Deploying Host Profiles]]
 * [[Clusters and Distribution Networking]]
+* [[TrueNAS]]
 
 ### [[Reflections]]
