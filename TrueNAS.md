@@ -27,11 +27,13 @@
   * Then select `Fresh Install`
   * Then enter a root password to use for logging into the web UI
   * It will also ask at some point how you would like to boot it, select `BIOS`
-* After rebooting the VM a couple of times, it will take you to a menu with 11 options    
+* After rebooting the VM a couple of times, it will take you to a menu with 11 options
+
 <img width="724" alt="Screen Shot 2021-03-08 at 6 40 23 PM" src="https://user-images.githubusercontent.com/56193455/110396313-d5027300-803d-11eb-82b2-9cfdc9a7ed59.png">
+
   * Select `Configure Network Interfaces` and change the IP address to the appropriate one
 * After another reboot, in a browser navigate to the IP Address to access the Web UI
-* This [resource](https://www.servethehome.com/building-a-lab-part-3-configuring-vmware-esxi-and-truenas-core/) can be used for the remainder of the lab
+* This [resource](https://www.servethehome.com/building-a-lab-part-3-configuring-vmware-esxi-and-truenas-core/) can be used for the remainder of the lab to set up ISCSI and NFS shares within TrueNAS and connect them to our ESXi Server
 
 ***
 
