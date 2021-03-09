@@ -41,4 +41,4 @@
 
 [Milestone Demonstration](https://drive.google.com/file/d/1BfINtlpoIbhBhAzuzY91KNqbONo10Y6G/view)
 
-[Reflection]()
+[Reflection](https://github.com/absentee-neptune/SYS-350/wiki/Week-6)
