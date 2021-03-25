@@ -48,6 +48,6 @@ When deploying a VM using a template, when customizing the settings select the `
 
 [Milestone Demonstration](https://drive.google.com/file/d/1EwFC7OznpGPP-vfb_d2m-CWp1i3YnaOy/view)
 
-[Customization Spec file](https://github.com/absentee-neptune/SYS-350/blob/main/windowsServer-temp.xml)
+[VM Customization Spec file](https://github.com/absentee-neptune/SYS-350/blob/main/windowsServer-temp.xml)
 
-[Reflection]()
+[Reflection](https://github.com/absentee-neptune/SYS-350/wiki/Week-8)
