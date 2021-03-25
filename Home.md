@@ -4,5 +4,6 @@
 * [[Deploying Host Profiles]]
 * [[Clusters and Distribution Networking]]
 * [[TrueNAS]]
+* [[Virtual Machine Customization]]
 
 ### [[Reflections]]
