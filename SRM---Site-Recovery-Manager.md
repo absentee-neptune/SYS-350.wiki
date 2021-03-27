@@ -49,13 +49,19 @@ Visit the [HOL](https://labs.hol.vmware.com/HOL/catalogs/catalog/1212) link and 
 
 **Module 3 - Executing a Disaster Recovery Plan using Site Recovery Manager**
 * New protection group
+<img width="554" alt="Screen Shot 2021-03-27 at 3 10 27 PM" src="https://user-images.githubusercontent.com/56193455/112731593-ad048200-8f0e-11eb-83b8-4bf83f384f82.png">
 
 * New recovery plan
+<img width="993" alt="Screen Shot 2021-03-27 at 3 19 02 PM" src="https://user-images.githubusercontent.com/56193455/112732352-d07bfc80-8f0f-11eb-9320-7a8ced9149af.png">
 
-* Completed recovery Test
+* Completed Recovery Test
+<img width="1023" alt="Screen Shot 2021-03-27 at 3 22 39 PM" src="https://user-images.githubusercontent.com/56193455/112732439-5dbf5100-8f10-11eb-8941-97cca602d584.png">
 
 * Completed site-wide recovery
+<img width="1021" alt="Screen Shot 2021-03-27 at 3 35 13 PM" src="https://user-images.githubusercontent.com/56193455/112732743-29e52b00-8f12-11eb-9d83-531e2f384738.png">
 
 * All of the VMs running in the Region B data center
+<img width="1200" alt="Screen Shot 2021-03-27 at 3 35 35 PM" src="https://user-images.githubusercontent.com/56193455/112732756-37021a00-8f12-11eb-80f7-a6efe9373b9d.png">
 
-* The report
+* The Audit report
+<img width="1231" alt="Screen Shot 2021-03-27 at 3 39 56 PM" src="https://user-images.githubusercontent.com/56193455/112732832-bee82400-8f12-11eb-8cd0-21ca73b466dd.png">
