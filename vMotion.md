@@ -7,10 +7,18 @@
 * Start the VM once ready
 
 **Verify Nested Hosts Configuration**
-
+* On each Nested-ESXi host, verify that there is a VMkernel adapter labeled `vMotion` with an IP of 10.0.17.3X and the vMotion service enabled
+* On the Nested-ESXi cluster, make sure DRS is enabled and that it is set to Fully Automated
 
 **Migrate**
+* Right-click on `TEST01` on press `Migrate`
+  * Select `Change both compute resource and storage` as the migration type
+  * Select the `ESXI2` host (10.0.17.21) as the compute resource
+  * Select a datastore to transfer the VM storage
 
+
+**Observed Processes with Migration**
+* 
 
 ***
 
