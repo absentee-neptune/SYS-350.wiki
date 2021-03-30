@@ -29,7 +29,7 @@
   * Only one task popped up in the Recent Task section of the vCenter console, _Relocate virtual machine_, with the target being the `TEST01` VM
   * When looking at the Recent Task section of the `Nested-ESXi1` console, only _Refresh Network System_ popped up as a task
   * When looking at the Recent Task section of the `Nested-ESXi2` console, _Refresh Network System_ and _Register VM_ popped up as tasks
-  * A spike in CPU usage was seen in both hosts, but the destination host CPU spike was higher than the source host during migration
+  * A spike in CPU usage was seen in both Nested-ESXi hosts, but the destination host CPU spike was higher than the source host during migration
 
 ***
 
