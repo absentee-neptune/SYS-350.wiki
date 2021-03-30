@@ -25,7 +25,7 @@
 **Observed Processes with Migration**
 * When the migration completes, the following is observed:
   * The set host on the `TEST01` VM summary page changes to the destination host set during migration
-  * The power status of the VM surprising did not change, yet I would think the VM would require a reboot anyway after a host change
+  * The power status of the VM surprisingly did not change, yet I would think the VM would require a reboot anyway after a host change
   * Only one task popped up in the Recent Task section of the vCenter console, _Relocate virtual machine_, with the target being the `TEST01` VM
   * When looking at the Recent Task section of the `Nested-ESXi1` console, only _Refresh Network System_ popped up as a task
   * When looking at the Recent Task section of the `Nested-ESXi2` console, _Refresh Network System_ and _Register VM_ popped up as tasks
