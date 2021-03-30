@@ -7,5 +7,6 @@
 * [[Virtual Machine Customization]]
 * [[SRM - Site Recovery Manager]]
 * [[vMotion]]
+* [[TrueNAS - Decommission]]
 
 ### [[Reflections]]
