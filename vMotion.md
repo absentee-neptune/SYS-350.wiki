@@ -13,12 +13,23 @@
 **Migrate**
 * Right-click on `TEST01` on press `Migrate`
   * Select `Change both compute resource and storage` as the migration type
-  * Select the `ESXI2` host (10.0.17.21) as the compute resource
+  * Select the `ESXI2` host (`10.0.17.21`) as the compute resource
   * Select a datastore to transfer the VM storage
-
+  * Leave the default Network Settings
+  * Leave the default vMotion priority settings
+  * Select Finish when ready
+* Pay close attention to the VM Console, Recent Tasks (Bottom of Screen), Cluster Stats, and the Power Status of the VM 
+  * What changes? 
+  * What Stays the Same?
 
 **Observed Processes with Migration**
-* 
+* When the migration completes, the following is observed:
+  * The set host on the `TEST01` VM summary page changes to the destination host set during migration
+  * The power status of the VM surprising did not change, yet I would think the VM would require a reboot anyway after a host change
+  * Only one task popped up in the Recent Task section of the vCenter console, _Relocate virtual machine_, with the target being the `TEST01` VM
+  * When looking at the Recent Task section of the `Nested-ESXi1` console, only _Refresh Network System_ popped up as a task
+  * When looking at the Recent Task section of the `Nested-ESXi2` console, _Refresh Network System_ and _Register VM_ popped up as tasks
+  * A spike in CPU usage was seen in both hosts, but the destination host CPU spike was higher than the source host during migration
 
 ***
 
