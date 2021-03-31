@@ -29,5 +29,3 @@
 ### Milestone Completion
 
 [Milestone Demonstration](https://drive.google.com/file/d/15_YaVIvHJnQTWMyQtx16qK5m90xwrMQr/view)
-
-[Reflection]()
