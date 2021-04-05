@@ -8,5 +8,6 @@
 * [[SRM - Site Recovery Manager]]
 * [[vMotion]]
 * [[TrueNAS - Decommission]]
+* [[ESXi/vCenter Upgrade]]
 
 ### [[Reflections]]
