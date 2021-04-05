@@ -1,11 +1,22 @@
 **Nested-ESXi Hosts Upgrade**
+* In the vSphere Client Interface console, navigate to the `Update Manager` section
+* Press on the `Baselines` tab and create a new Baseline
+  * Enter a name for the Baseline and select `Patch` as the content
+  * 
 
 **vCenter Upgrade**
+* Navigate to the vCenter Appliance Management Interface console at `https://vcenter.domain.local:5480`
+* Go to the `Update` tab
+* Under `Available Updates`, select `Version Update 6.7.0.47`, then press `Stage and Install`
+  * Accept the EULA
+  * Join the CEIP (or not) 
+  * check _I have backed up vCenter Server and its associated databases_ 
+  * Press `Finish`
+* Installation time depends on the size of the environment, mine was estimated to take **507 minutes** so I left it overnight
 
 ***
 
 ### Milestone Completion
-
 [Milestone Demonstration]()
 
 [Reflection]()
