@@ -9,5 +9,6 @@
 * [[vMotion]]
 * [[TrueNAS - Decommission]]
 * [[ESXi/vCenter Upgrade]]
+* [[Management Automation]]
 
 ### [[Reflections]]
