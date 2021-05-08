@@ -10,5 +10,6 @@
 * [[TrueNAS - Decommission]]
 * [[ESXi/vCenter Upgrade]]
 * [[Management Automation]]
+* [[Deploying a vCenter High Availability Cluster]]
 
 ### [[Reflections]]
