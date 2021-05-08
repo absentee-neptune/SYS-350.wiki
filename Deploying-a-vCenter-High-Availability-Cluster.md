@@ -1,8 +1,8 @@
 **Creating the HA Network on ESXi**
 
-Go to the ESXi host management UI. Log in as root and select Networking from Navigator.
+Go to the ESXi host management UI. Log in as root and select _Networking_ from the navigator.
 
-Click on Add port group and type in the port group name (HA in this case). Next, select the vSwitch where you want the port group created or just create a new one. Promiscuous mode may be enabled on the vSwitch to allow inbound and outbound traffic to the rest of the world.
+Click on _Add port group_ and type in the port group name (HA in this case). Next, select the vSwitch where you want the port group created or just create a new one. The promiscuous mode may be enabled on the vSwitch to allow inbound and outbound traffic to the rest of the world.
 
 **Installing the Active Node**
 
@@ -10,12 +10,12 @@ Refer to the page [[vCenter]]
 
 **Creating the HA Cluster**
 
-First, go to the vCenter UI and log in as administrator@vsphere.local
-* Using the vSphere Web Client, highlight the vCenter Server name in Navigator and select the Configure tab. 
-  * Under Settings, select vCenter HA and click on the Configure button.
-* Select the newly created HA Network and the Hosts wanting to be used for the Passive and Witness nodes.
+First, go to the vCenter UI and log in as _administrator@vsphere.local_
+* Using the vSphere Web Client, highlight the vCenter Server name in the navigator and select the _Configure_ tab. 
+  * Under _Settings_, select _vCenter HA_ and click on the _Configure_ button.
+* Select the newly created HA network and the Hosts wanting to be used for the Passive and Witness nodes.
 * Type in the private HA IP addresses for both the Passive and Witness node.
-* Review the nodes configuration. Press Next.
+* Review the configurations. Press Next.
 * When ready, press Finish
 
 ***
